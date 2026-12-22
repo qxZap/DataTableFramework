@@ -2,7 +2,7 @@
 
 ![DataTable Framework](media/cover.svg)
 
-**Lets every Motor Town mod add parts, vehicles, cargo and items side by side, so no mod overwrites another's tables. Required by MoreTuning and most part and vehicle mods for 0.7.20.**
+**Lets every Motor Town mod add parts, vehicles, cargo and items side by side, so no mod overwrites another's tables. Required by MoreTuning and most part and vehicle mods for 0.7.21.**
 
 Motor Town keeps its parts, vehicles, cargo and items in data tables. Before this framework, a mod that wanted to add to one of those tables had to ship its own copy of it, and only one copy can win. Install two such mods and the one that loads last silently replaces the other's rows: parts vanish from the garage, vehicles disappear from dealers, saved cars lose their engines.
 
@@ -11,7 +11,7 @@ The DataTable Framework fixes that. It ships one shared version of each table th
 ### What it covers
 
 - 14 tables the game reads: VehicleParts, Vehicles, Items, Cargos, CharacterBodyParts, Buildings, Buffs, Emotes, the four voice tables, HelpText and RichImageAll2
-- 36 mod tables already listed, from MoreTuning, Overlord HX8, Rak's Heavy Haul Pack, Teh's Engine Sound Pack, Proxy's TechWheels and Oversize Cargo, Maja's Detail Works, SlideZone's attachments, AMC Tires, Suspension Expansion, MoreAttachments, Biceps, VehicleLabs, the Arini island and Boater Town
+- 126 mod tables already listed, from MoreTuning, Overlord HX8, Rak's Heavy Haul Pack, Teh's Engine Sound Pack, Proxy's TechWheels and Oversize Cargo, Maja's Detail Works, SlideZone's attachments, AMC Tires, Suspension Expansion, MoreAttachments, Biceps, VehicleLabs, the Arini island and Boater Town
 - 32 reserved car slots for rtwin's ReservedVehicleFramework layout, so standalone car mods (the Hachiroku AE86 and later) register without anyone editing the framework
 - a shared decal table, so decal packs add to it instead of replacing it
 
@@ -35,11 +35,11 @@ Saves store parts and vehicles by their row name. The framework never renames a 
 
 ### For mod makers
 
-Ship your rows as your own table (for example /Game/DataAsset/VehicleParts/VehicleParts_YourMod) instead of a copy of the game's table, and ask to have it listed. The full list of registered tables, by table and by author, is in [REGISTRY.md](DataTableFramework/REGISTRY.md). Keep your row names unique: when two mods define the same row, the one listed later wins.
+Ship your rows as your own table (for example /Game/DataAsset/VehicleParts/VehicleParts_YourMod) instead of a copy of the game's table, and ask to have it listed, or open a pull request. A car mod can take one of the free reserved slots the same way: add your line to `SLOTS_TAKEN` in `registry_doc.py` and regenerate REGISTRY.md. The slots are already in the pak, so a new one works without a framework update. The full list of registered tables, by table and by author, is in [REGISTRY.md](DataTableFramework/REGISTRY.md). Keep your row names unique: when two mods define the same row, the one listed later wins.
 
 ### Compatibility
 
-Built for Motor Town 0.7.20. Rebuilt after every game update, because it carries the game's own rows too.
+Built for Motor Town 0.7.21. Rebuilt after every game update, because it carries the game's own rows too.
 
 ## Registered tables
 
@@ -50,7 +50,7 @@ Built for Motor Town 0.7.20. Rebuilt after every game update, because it carries
 The pak is built with the MoreTuning toolchain (UAssetGUI 1.1.1, `VER_UE5_4`, a current Motor Town usmap). The tools import `Rebase/` from a MoreTuning checkout; paths are absolute and machine-specific. After a game update:
 
 ```
-python DataTableFramework/update.py        # pull vanilla, rebuild every composite, GameResource, the dealers
+python DataTableFramework/update.py        # pull vanilla, rebuild every composite and the dealers
 python DataTableFramework/registry_doc.py  # REGISTRY.md from registry.json
 ```
 
