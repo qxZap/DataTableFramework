@@ -292,10 +292,10 @@ Tables per slot: Vehicles -> `DT_Vehicles`, VehicleParts -> `DT_VehicleParts`, D
 |---|---|
 | Slot01 | Austin - Overlord HX8 1.0.2 (VehicleParts, Vehicles: Atlas 112, Decals) |
 | Slot02 | Atlas 8x4 Container (MotorTown(WIP) 7.20; Vehicles + dealer, row Atlas_8x4_Container; reserved 2026-11-20) |
-| Slot03 | free |
-| Slot04 | free |
-| Slot05 | free |
-| Slot06 | free |
+| Slot03 | randominsurgent - Rascal Heavy Mining and Haulage (Vehicles, VehicleParts + dealer: Rascal 8x4, Titan 10x10, Dumpo, dollies; reserved 2026-12-22) |
+| Slot04 | randominsurgent - Rascal Heavy Mining and Haulage, Flatbed Add-on (Vehicles, VehicleParts + dealer; reserved 2026-12-22) |
+| Slot05 | randominsurgent - Rascal Heavy Mining and Haulage (future add-on; reserved 2026-12-22) |
+| Slot06 | randominsurgent - Rascal Heavy Mining and Haulage (future add-on; reserved 2026-12-22) |
 | Slot07 | free |
 | Slot08 | free |
 | Slot09 | free |
