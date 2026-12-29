@@ -435,10 +435,10 @@ Tables per slot: Vehicles -> `DT_Vehicles`, VehicleParts -> `DT_VehicleParts`, D
 | Slot02 | Atlas 8x4 Container (MotorTown(WIP) 7.20; Vehicles + dealer, row Atlas_8x4_Container; reserved 2026-11-20) |
 | Slot03 | randominsurgent - Rascal Heavy Mining and Haulage (Vehicles, VehicleParts + dealer: Rascal 8x4, Titan 10x10, Dumpo, dollies; reserved 2026-12-22) |
 | Slot04 | randominsurgent - Rascal Heavy Mining and Haulage, Flatbed Add-on (Vehicles, VehicleParts + dealer; reserved 2026-12-22) |
-| Slot05 | randominsurgent - Rascal Heavy Mining and Haulage (future add-on; reserved 2026-12-22) |
+| Slot05 | randominsurgent - Rascal Grand Tourer (Vehicles, VehicleParts + dealer: coach, luggage trailer; reserved 2026-12-22) |
 | Slot06 | randominsurgent - Rascal Heavy Mining and Haulage (future add-on; reserved 2026-12-22) |
-| Slot07 | free |
-| Slot08 | free |
+| Slot07 | randominsurgent - Rascal Heavy Mining and Haulage (future add-on; reserved 2026-12-29) |
+| Slot08 | randominsurgent - Lockable Diff for Stock Trucks (DealerComponent only, no tables; reserved 2026-12-29) |
 | Slot09 | free |
 | Slot10 | free |
 | Slot11 | free |
