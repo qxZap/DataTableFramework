@@ -7,11 +7,17 @@
     "channels: the old Ch0001..Ch1000 scheme. The framework no longer ships channel parents or stubs, so a ChNNNN file is never read."
   ],
   "channels": {},
+  "first": {
+    "_about": "Tables listed before vanilla's parents: vanilla (or a mod's replacement of it) wins every shared row. Listed at all so ZMT Loader, which adds unlisted tables last, leaves them alone.",
+    "VehicleParts": {
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanWheels": "Proxy - TechTrailers: old copies of 16 vanilla Wheels rows without their paint slots, opened to Caravan"
+    }
+  },
   "adopted": {
     "VehicleParts": {
       "/Game/DataAsset/VehicleParts/Wheels_PT": "Proxy - TechWheels / WheelSizeUnlimited",
       "/Game/DataAsset/VehicleParts/VehicleParts_Proxy": "Proxy - TechTrailers (TrailerHitch_ProxyRing)",
-      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires": "Proxy - TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes). Not adopted: VehicleParts_ProxyCaravanWheels, 16 vanilla Wheels rows that would put vanilla meshes back on Maja's Wheel Works; WheelSizeUnlimited clears the gates anyway",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires": "Proxy - TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes).",
       "/Game/HX8/OverlordParts/DT_HX8_LegacyParts": "Austin - Overlord HX8",
       "/Game/HX8/OverlordParts/DT_Overlord_GarageParts": "Austin - Overlord HX8",
       "/Game/HX8/ExhaustTipsR135/DT_HX8_ExhaustTips": "Austin - Overlord HX8",
@@ -58,7 +64,25 @@
       "/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderEngine": "Proxy - TechTrackLoader",
       "/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderTrans": "Proxy - TechTrackLoader",
       "/Game/DataAsset/VehicleParts/VehicleParts_SuspensionTuning": "qxZap - Suspension Tuning (Big Brake Kits; was rtwin's Slot01 until 2026-11-19, Overlord took it)",
-      "/Game/DataAsset/VehicleParts/VehicleParts_RascalHeavyHaul": "Rascal - Heavy Haul (its 21 parts; RascalCompat/build.py moves them out of its CargoBed copy)"
+      "/Game/DataAsset/VehicleParts/VehicleParts_RascalHeavyHaul": "Rascal - Heavy Haul (its 21 parts; RascalCompat/build.py moves them out of its CargoBed copy)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesMule6x6": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxle": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxleRecovery": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesKalahari1100": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyRamW350": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500CC": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Flatbed": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500SRW": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Wrecker": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XL": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLCC": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLFlatbed": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLSRW": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLWrecker": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)"
     },
     "Cargos": {
       "/Game/DataAsset/Cargos_Proxy": "Proxy - Oversize Cargo",
@@ -76,13 +100,20 @@
       "/Game/DataAsset/Items/Items_ProxyRepair": "Proxy - TechRepairKit",
       "/Game/DataAsset/Items/Items_SlidesPlaceables": "SlideZone/Proxy - listed by zzzzSlideZone_ProxyTech_Compat_7.20 (not installed here; a missing parent is skipped)",
       "/Game/DataAsset/Items/Items_CBRadio": "qxZap - CB Radio (the CB Handheld Radio item, sold at the tech store)",
-      "/Game/DataAsset/Items/Items_BoaterTown": "qxZap - Boater Town (Attachment_BT_NetCrane, the fishing net crane, boats only; built by the Arini session)"
+      "/Game/DataAsset/Items/Items_BoaterTown": "qxZap - Boater Town (Attachment_BT_NetCrane, the fishing net crane, boats only; built by the Arini session)",
+      "/Game/DataAsset/Items/Items_ProxyTiller": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Items/Items_SlidesColt": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Items/Items_ProxyPoliceKit": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Items/Items_ProxyTrafficStop": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Items/Items_Explore": "qxZap - Explore (optional pak, may never ship; a missing parent is skipped)",
+      "/Game/DataAsset/Items/Items_Electrician": "qxZap - Mangalia electrician job (own mod, built by the Arini session; a missing parent is skipped)"
     },
     "CharacterBodyParts": {
       "/Game/DataTableFramework/Hubs/SlideZone/CharacterBodyParts_SlideZone": "qxZap - SlideZone fix (hub for Slide's tables, optional pak)",
       "/Game/DataAsset/CharacterBody/CharacterBodyParts_Slides": "SlideZone - Slide Industries Attachments",
       "/Game/DataAsset/CharacterBody/CharacterBodyParts_Biceps": "qxZap/sati - Biceps",
-      "/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown": "qxZap - Boater Town: Beyond the Waves (reserved 2026-12-22 for its clothing and gear; a missing table is skipped)"
+      "/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown": "qxZap - Boater Town: Beyond the Waves (reserved 2026-12-22 for its clothing and gear; a missing table is skipped)",
+      "/Game/DataAsset/CharacterBody/CharacterBodyParts_Explore": "qxZap - Explore (optional pak, may never ship; a missing parent is skipped)"
     },
     "Vehicles": {
       "/Game/DataAsset/Vehicles/Vehicles_Arini": "qxZap - Arini island (changed + added vehicle rows, incl. Crany and Goliath4-DB from Vehicles_Deprecated)",
@@ -132,7 +163,18 @@
       "/Game/DataAsset/Vehicles/Vehicles_SlidesProxyStinger9": "SlideZone/Proxy - listed by zzzzSlideZone_ProxyTech_Compat_7.20 (not installed here; a missing parent is skipped)",
       "/Game/DataAsset/Vehicles/Vehicles_ProxyHighwayHauler": "SlideZone/Proxy - listed by zzzzSlideZone_ProxyTech_Compat_7.20 (not installed here; a missing parent is skipped)",
       "/Game/DataAsset/Vehicles/Vehicles_ProxyTrackLoader": "Proxy - TechTrackLoader",
-      "/Game/DataAsset/Vehicles/Vehicles_RascalHeavyHaul": "Rascal - Heavy Haul (its 5 vehicles; RascalCompat/build.py moves them out of its Vehicles_Trailers copy)"
+      "/Game/DataAsset/Vehicles/Vehicles_RascalHeavyHaul": "Rascal - Heavy Haul (its 5 vehicles; RascalCompat/build.py moves them out of its Vehicles_Trailers copy)",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesMule6x6": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxle": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxleRecovery": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesKalahari1100": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesColt5500XLPolice": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyRamW350": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyTiller": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyFireEngine": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyPumper": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)"
     },
     "Decals": {
       "/Game/DataAsset/Decals_MTCTF": "Decals composite parent (gameresource.py), between Decals_Vanilla and the 32 DT_Decals slots, in Slide's-compat order. Listed by Slide's compat; not installed here, so skipped",

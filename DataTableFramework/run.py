@@ -183,6 +183,20 @@ def adopted(comp):
     return out
 
 
+def first(comp):
+    """Registered tables that go before vanilla's parents, so vanilla wins their rows."""
+    with open(REGISTRY, encoding="utf-8") as f:
+        return list(json.load(f).get("first", {}).get(comp, {}))
+
+
+def to_front(comp_table, n):
+    """Move the last n ParentTables entries to the front (entry names are positions)."""
+    plist = props(comp_table["Exports"][0])["ParentTables"]["Value"]
+    plist[:] = plist[-n:] + plist[:-n]
+    for i, entry in enumerate(plist):
+        entry["Name"] = str(i)
+
+
 def check_table(path, expect_struct, expect_rows=0, out=None):
     t = load(to_json(path, out or path[: -len(".uasset")] + ".check.json"))
     e = t["Exports"][0]
@@ -196,11 +210,14 @@ def check_table(path, expect_struct, expect_rows=0, out=None):
 
 
 
-def write_composite(comp_table, src_file, packages, mod_content, tag):
+def write_composite(comp_table, src_file, packages, mod_content, tag, lead=()):
     """comp_table (vanilla's composite) + packages after its parents, written at the
     composite's own path under mod_content and read back. Returns the parent list."""
     table = copy.deepcopy(comp_table)
     add_parents(table, packages)
+    if lead:
+        add_parents(table, lead)
+        to_front(table, len(lead))
     tmp = os.path.join(WORK, f"{os.path.basename(src_file)[:-7]}.{tag}.json")
     os.makedirs(WORK, exist_ok=True)
     save(table, tmp)
@@ -242,7 +259,7 @@ def build(comp, comp_file):
     vanilla_parents = parents(table)
     struct = imp(table, props(table["Exports"][0])["RowStruct"]["Value"])["ObjectName"]
     theirs = adopted(comp)
-    write_composite(table, comp_file, theirs, MOD, "framework")
+    write_composite(table, comp_file, theirs, MOD, "framework", first(comp))
     print(f"  {comp}: {struct}, {len(vanilla_parents)} vanilla parents + {len(theirs)} mod tables")
     rel = os.path.relpath(comp_file, VANILLA)
     return {"composite": comp, "path": "/Game/" + rel[: -len(".uasset")].replace(os.sep, "/"),
@@ -261,6 +278,8 @@ def demo():
                           "/Game/DataAsset/VehicleParts/VehicleParts_MoreTuning",
                           "/Game/DataAsset/VehicleParts/VehicleParts_MoreTuningNoLimits"], parents(t)
     assert "VehicleParts_MoreTuning" in t["NameMap"] and t["Generations"][0]["NameCount"] == len(t["NameMap"])
+    to_front(t, 1)
+    assert [p.rsplit("/", 1)[1] for p in parents(t)] == ["VehicleParts_MoreTuningNoLimits", "Engines", "VehicleParts_MoreTuning"]
     assert PAK.endswith("_99_P"), "the framework must outrank every mod pak's composite copy"
     slots = [p for p in adopted("Vehicles") if "/ReservedRegistration/" in p]
     assert slots[0] == "/Game/ReservedRegistration/Slots/Slot01/DT_Vehicles" and len(slots) == 32, slots[:2]

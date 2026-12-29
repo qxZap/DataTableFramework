@@ -2,17 +2,17 @@
 
 Every table the DataTable Framework lists, generated from `DataTableFramework/registry.json` by `registry_doc.py`. Within a table, later entries win a same-named row: vanilla first, then these in order.
 
-**126 mod tables** in 8 composites, from **16 authors**, plus **32 reserved car slots**.
+**162 mod tables** in 8 composites, from **17 authors**, plus **32 reserved car slots**.
 
 ## By table
 
-### VehicleParts (50)
+### VehicleParts (68)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
 | 1 | `/Game/DataAsset/VehicleParts/Wheels_PT` | Proxy | TechWheels / WheelSizeUnlimited |
 | 2 | `/Game/DataAsset/VehicleParts/VehicleParts_Proxy` | Proxy | TechTrailers (TrailerHitch_ProxyRing) |
-| 3 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires` | Proxy | TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes). Not adopted: VehicleParts_ProxyCaravanWheels, 16 vanilla Wheels rows that would put vanilla meshes back on Maja's Wheel Works; WheelSizeUnlimited clears the gates anyway |
+| 3 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires` | Proxy | TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes). |
 | 4 | `/Game/HX8/OverlordParts/DT_HX8_LegacyParts` | Austin | Overlord HX8 |
 | 5 | `/Game/HX8/OverlordParts/DT_Overlord_GarageParts` | Austin | Overlord HX8 |
 | 6 | `/Game/HX8/ExhaustTipsR135/DT_HX8_ExhaustTips` | Austin | Overlord HX8 |
@@ -60,6 +60,24 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 48 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderTrans` | Proxy | TechTrackLoader |
 | 49 | `/Game/DataAsset/VehicleParts/VehicleParts_SuspensionTuning` | qxZap | Suspension Tuning (Big Brake Kits; was rtwin's Slot01 until 2026-11-19, Overlord took it) |
 | 50 | `/Game/DataAsset/VehicleParts/VehicleParts_RascalHeavyHaul` | Rascal | Heavy Haul (its 21 parts; RascalCompat/build.py moves them out of its CargoBed copy) |
+| 51 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesMule6x6` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 52 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxle` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 53 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxleRecovery` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 54 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesKalahari1100` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 55 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyRamW350` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 56 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 57 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500CC` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 58 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Flatbed` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 59 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500SRW` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 60 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Wrecker` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 61 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XL` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 62 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLCC` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 63 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLFlatbed` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 64 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLSRW` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 65 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLWrecker` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 66 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 67 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 68 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 
 ### Cargos (4)
 
@@ -70,7 +88,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 3 | `/Game/DataAsset/Cargos_CapitalistEconomy` | qxZap | Capitalist Economy (vanilla rows, stacking on, no volume discount) |
 | 4 | `/Game/DataAsset/Cargos_BoaterTown` | qxZap | Boater Town: Beyond the Waves (reserved 2026-12-22 for its cargo; a missing table is skipped) |
 
-### Items (10)
+### Items (16)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
@@ -84,8 +102,14 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 8 | `/Game/DataAsset/Items/Items_SlidesPlaceables` | SlideZone/Proxy | listed by zzzzSlideZone_ProxyTech_Compat_7.20 (not installed here; a missing parent is skipped) |
 | 9 | `/Game/DataAsset/Items/Items_CBRadio` | qxZap | CB Radio (the CB Handheld Radio item, sold at the tech store) |
 | 10 | `/Game/DataAsset/Items/Items_BoaterTown` | qxZap | Boater Town (Attachment_BT_NetCrane, the fishing net crane, boats only; built by the Arini session) |
+| 11 | `/Game/DataAsset/Items/Items_ProxyTiller` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 12 | `/Game/DataAsset/Items/Items_SlidesColt` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 13 | `/Game/DataAsset/Items/Items_ProxyPoliceKit` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 14 | `/Game/DataAsset/Items/Items_ProxyTrafficStop` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 15 | `/Game/DataAsset/Items/Items_Explore` | qxZap | Explore (optional pak, may never ship; a missing parent is skipped) |
+| 16 | `/Game/DataAsset/Items/Items_Electrician` | qxZap | Mangalia electrician job (own mod, built by the Arini session; a missing parent is skipped) |
 
-### CharacterBodyParts (4)
+### CharacterBodyParts (5)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
@@ -93,8 +117,9 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 2 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_Slides` | SlideZone | Slide Industries Attachments |
 | 3 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_Biceps` | qxZap/sati | Biceps |
 | 4 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown` | qxZap | Boater Town: Beyond the Waves (reserved 2026-12-22 for its clothing and gear; a missing table is skipped) |
+| 5 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_Explore` | qxZap | Explore (optional pak, may never ship; a missing parent is skipped) |
 
-### Vehicles (48)
+### Vehicles (59)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
@@ -146,6 +171,17 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 46 | `/Game/DataAsset/Vehicles/Vehicles_ProxyHighwayHauler` | SlideZone/Proxy | listed by zzzzSlideZone_ProxyTech_Compat_7.20 (not installed here; a missing parent is skipped) |
 | 47 | `/Game/DataAsset/Vehicles/Vehicles_ProxyTrackLoader` | Proxy | TechTrackLoader |
 | 48 | `/Game/DataAsset/Vehicles/Vehicles_RascalHeavyHaul` | Rascal | Heavy Haul (its 5 vehicles; RascalCompat/build.py moves them out of its Vehicles_Trailers copy) |
+| 49 | `/Game/DataAsset/Vehicles/Vehicles_SlidesMule6x6` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 50 | `/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxle` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 51 | `/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxleRecovery` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 52 | `/Game/DataAsset/Vehicles/Vehicles_SlidesKalahari1100` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 53 | `/Game/DataAsset/Vehicles/Vehicles_SlidesColt5500XLPolice` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 54 | `/Game/DataAsset/Vehicles/Vehicles_ProxyRamW350` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 55 | `/Game/DataAsset/Vehicles/Vehicles_ProxyTiller` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 56 | `/Game/DataAsset/Vehicles/Vehicles_ProxyFireEngine` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 57 | `/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 58 | `/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 59 | `/Game/DataAsset/Vehicles/Vehicles_ProxyPumper` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 
 ### Decals (8)
 
@@ -178,7 +214,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 
 - **VehicleParts** `/Game/DataAsset/VehicleParts/Wheels_PT` -- TechWheels / WheelSizeUnlimited
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_Proxy` -- TechTrailers (TrailerHitch_ProxyRing)
-- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires` -- TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes). Not adopted: VehicleParts_ProxyCaravanWheels, 16 vanilla Wheels rows that would put vanilla meshes back on Maja's Wheel Works; WheelSizeUnlimited clears the gates anyway
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires` -- TechTrailers (8 vanilla tyre rows + its trailers in VehicleTypes; before MoreTuning, whose copies clear VehicleTypes).
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoader` -- TechTrackLoader
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderEngine` -- TechTrackLoader
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderTrans` -- TechTrackLoader
@@ -203,7 +239,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 - **VehicleParts** `/Game/HX8/EngineAestheticR200/DT_HX8_EngineAesthetic` -- Overlord HX8
 - **VehicleParts** `/Game/HX8/TowUpgradeR253/DT_HX8_TowUpgrade` -- Overlord HX8
 
-### qxZap (24)
+### qxZap (27)
 
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_MoreTuning` -- MoreTuning (own rows, Motor Works, vehicle gates stripped)
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_MoreTuningNoLimits` -- MoreTuning No Limits (after MoreTuning: overrides its rows)
@@ -218,8 +254,11 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 - **Items** `/Game/DataTableFramework/Hubs/SlideZone/Items_SlideZone` -- SlideZone fix (hub for Slide's tables, optional pak)
 - **Items** `/Game/DataAsset/Items/Items_CBRadio` -- CB Radio (the CB Handheld Radio item, sold at the tech store)
 - **Items** `/Game/DataAsset/Items/Items_BoaterTown` -- Boater Town (Attachment_BT_NetCrane, the fishing net crane, boats only; built by the Arini session)
+- **Items** `/Game/DataAsset/Items/Items_Explore` -- Explore (optional pak, may never ship; a missing parent is skipped)
+- **Items** `/Game/DataAsset/Items/Items_Electrician` -- Mangalia electrician job (own mod, built by the Arini session; a missing parent is skipped)
 - **CharacterBodyParts** `/Game/DataTableFramework/Hubs/SlideZone/CharacterBodyParts_SlideZone` -- SlideZone fix (hub for Slide's tables, optional pak)
 - **CharacterBodyParts** `/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown` -- Boater Town: Beyond the Waves (reserved 2026-12-22 for its clothing and gear; a missing table is skipped)
+- **CharacterBodyParts** `/Game/DataAsset/CharacterBody/CharacterBodyParts_Explore` -- Explore (optional pak, may never ship; a missing parent is skipped)
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_Arini` -- Arini island (changed + added vehicle rows, incl. Crany and Goliath4-DB from Vehicles_Deprecated)
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_VehicleLabs` -- VehicleLabs (fuel pumps, bulk economy, removable body parts; D:/MTLiveMap/vehicle_mod/tables.py). After Arini: it carries Arini's rows with its own changes on top, so it must win
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_Biceps` -- Biceps (standalone car, row C0100_Biceps; built by the Arini session)
@@ -321,6 +360,42 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 
 - **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_RascalHeavyHaul` -- Heavy Haul (its 21 parts; RascalCompat/build.py moves them out of its CargoBed copy)
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_RascalHeavyHaul` -- Heavy Haul (its 5 vehicles; RascalCompat/build.py moves them out of its Vehicles_Trailers copy)
+
+### Proxy/SlideZone (33)
+
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesMule6x6` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxle` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxleRecovery` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesKalahari1100` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyRamW350` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500CC` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Flatbed` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500SRW` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Wrecker` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XL` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLCC` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLFlatbed` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLSRW` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLWrecker` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **VehicleParts** `/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Items** `/Game/DataAsset/Items/Items_ProxyTiller` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Items** `/Game/DataAsset/Items/Items_SlidesColt` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Items** `/Game/DataAsset/Items/Items_ProxyPoliceKit` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Items** `/Game/DataAsset/Items/Items_ProxyTrafficStop` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_SlidesMule6x6` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxle` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxleRecovery` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_SlidesKalahari1100` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_SlidesColt5500XLPolice` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyRamW350` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyTiller` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyFireEngine` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat` -- listed by their 0.7.21 paks (a missing parent is skipped)
+- **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyPumper` -- listed by their 0.7.21 paks (a missing parent is skipped)
 
 ### Maja (2)
 

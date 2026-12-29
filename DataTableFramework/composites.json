@@ -7,7 +7,9 @@
       "/Game/DataAsset/Buffs/Buffs_0",
       "/Game/DataAsset/Buffs/Buffs_Food"
     ],
-    "mod_tables": []
+    "mod_tables": [
+      "/Game/DataAsset/Buffs/Buffs_BoaterTown"
+    ]
   },
   {
     "composite": "Buildings",
@@ -19,7 +21,9 @@
       "/Game/DataAsset/Buildings/Buildings_Object",
       "/Game/DataAsset/Buildings/Buildings_Module"
     ],
-    "mod_tables": []
+    "mod_tables": [
+      "/Game/DataAsset/Buildings/Buildings_BoaterTown"
+    ]
   },
   {
     "composite": "Cargos",
@@ -32,7 +36,8 @@
     "mod_tables": [
       "/Game/DataAsset/Cargos_Proxy",
       "/Game/DataAsset/Cargos_Arini",
-      "/Game/DataAsset/Cargos_CapitalistEconomy"
+      "/Game/DataAsset/Cargos_CapitalistEconomy",
+      "/Game/DataAsset/Cargos_BoaterTown"
     ]
   },
   {
@@ -52,7 +57,8 @@
     "mod_tables": [
       "/Game/DataTableFramework/Hubs/SlideZone/CharacterBodyParts_SlideZone",
       "/Game/DataAsset/CharacterBody/CharacterBodyParts_Slides",
-      "/Game/DataAsset/CharacterBody/CharacterBodyParts_Biceps"
+      "/Game/DataAsset/CharacterBody/CharacterBodyParts_Biceps",
+      "/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown"
     ]
   },
   {
@@ -139,7 +145,11 @@
       "/Game/DataAsset/Items/Items_ProxyRepair",
       "/Game/DataAsset/Items/Items_SlidesPlaceables",
       "/Game/DataAsset/Items/Items_CBRadio",
-      "/Game/DataAsset/Items/Items_BoaterTown"
+      "/Game/DataAsset/Items/Items_BoaterTown",
+      "/Game/DataAsset/Items/Items_ProxyTiller",
+      "/Game/DataAsset/Items/Items_SlidesColt",
+      "/Game/DataAsset/Items/Items_ProxyPoliceKit",
+      "/Game/DataAsset/Items/Items_ProxyTrafficStop"
     ]
   },
   {
@@ -180,6 +190,7 @@
       "/Game/DataAsset/VehicleParts/Horns"
     ],
     "mod_tables": [
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanWheels",
       "/Game/DataAsset/VehicleParts/Wheels_PT",
       "/Game/DataAsset/VehicleParts/VehicleParts_Proxy",
       "/Game/DataAsset/VehicleParts/VehicleParts_ProxyCaravanTires",
@@ -230,6 +241,24 @@
       "/Game/DataAsset/VehicleParts/VehicleParts_ProxyTrackLoaderTrans",
       "/Game/DataAsset/VehicleParts/VehicleParts_SuspensionTuning",
       "/Game/DataAsset/VehicleParts/VehicleParts_RascalHeavyHaul",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesMule6x6",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxle",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesLongHoodTriaxleRecovery",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesKalahari1100",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyRamW350",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500CC",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Flatbed",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500SRW",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500Wrecker",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XL",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLCC",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLFlatbed",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLSRW",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLWrecker",
+      "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns",
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero",
       "/Game/ReservedRegistration/Slots/Slot01/DT_VehicleParts",
       "/Game/ReservedRegistration/Slots/Slot02/DT_VehicleParts",
       "/Game/ReservedRegistration/Slots/Slot03/DT_VehicleParts",
@@ -331,6 +360,17 @@
       "/Game/DataAsset/Vehicles/Vehicles_ProxyHighwayHauler",
       "/Game/DataAsset/Vehicles/Vehicles_ProxyTrackLoader",
       "/Game/DataAsset/Vehicles/Vehicles_RascalHeavyHaul",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesMule6x6",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxle",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesLongHoodTriaxleRecovery",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesKalahari1100",
+      "/Game/DataAsset/Vehicles/Vehicles_SlidesColt5500XLPolice",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyRamW350",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyTiller",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyFireEngine",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat",
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyPumper",
       "/Game/ReservedRegistration/Slots/Slot01/DT_Vehicles",
       "/Game/ReservedRegistration/Slots/Slot02/DT_Vehicles",
       "/Game/ReservedRegistration/Slots/Slot03/DT_Vehicles",
