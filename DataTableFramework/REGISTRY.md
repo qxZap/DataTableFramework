@@ -2,11 +2,11 @@
 
 Every table the DataTable Framework lists, generated from `DataTableFramework/registry.json` by `registry_doc.py`. Within a table, later entries win a same-named row: vanilla first, then these in order.
 
-**162 mod tables** in 8 composites, from **17 authors**, plus **32 reserved car slots**.
+**164 mod tables** in 8 composites, from **17 authors**, plus **32 reserved car slots**.
 
 ## By table
 
-### VehicleParts (68)
+### VehicleParts (69)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
@@ -78,6 +78,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 66 | `/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 | 67 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 | 68 | `/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 69 | `/Game/Majas/DataTables/Majas_VehParts` | Maja | Vehicle Parts |
 
 ### Cargos (4)
 
@@ -119,7 +120,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 4 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_BoaterTown` | qxZap | Boater Town: Beyond the Waves (reserved 2026-12-22 for its clothing and gear; a missing table is skipped) |
 | 5 | `/Game/DataAsset/CharacterBody/CharacterBodyParts_Explore` | qxZap | Explore (optional pak, may never ship; a missing parent is skipped) |
 
-### Vehicles (59)
+### Vehicles (60)
 
 | # | Table | Author | Mod |
 |---|---|---|---|
@@ -182,6 +183,7 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 | 57 | `/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 | 58 | `/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
 | 59 | `/Game/DataAsset/Vehicles/Vehicles_ProxyPumper` | Proxy/SlideZone | listed by their 0.7.21 paks (a missing parent is skipped) |
+| 60 | `/Game/Majas/DataTables/Majas_Vehicles` | Maja | Vehicles |
 
 ### Decals (8)
 
@@ -397,9 +399,11 @@ Every table the DataTable Framework lists, generated from `DataTableFramework/re
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat` -- listed by their 0.7.21 paks (a missing parent is skipped)
 - **Vehicles** `/Game/DataAsset/Vehicles/Vehicles_ProxyPumper` -- listed by their 0.7.21 paks (a missing parent is skipped)
 
-### Maja (2)
+### Maja (4)
 
+- **VehicleParts** `/Game/Majas/DataTables/Majas_VehParts` -- Vehicle Parts
 - **Items** `/Game/DataAsset/Items/Items_MajasDetailWorks` -- Detail Works
+- **Vehicles** `/Game/Majas/DataTables/Majas_Vehicles` -- Vehicles
 - **Decals** `/Game/DataAsset/Decals_Maja` -- Decal Pack (362 rows)
 
 ### SlideZone (4)
