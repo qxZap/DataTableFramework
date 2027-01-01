@@ -82,7 +82,8 @@
       "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLWrecker": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
       "/Game/DataAsset/VehicleParts/VehicleParts_SlidesColt5500XLPolice": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
       "/Game/DataAsset/VehicleParts/VehicleParts_ProxyHorns": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
-      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)"
+      "/Game/DataAsset/VehicleParts/VehicleParts_ProxyToterAero": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/Majas/DataTables/Majas_VehParts": "Maja - Vehicle Parts"
     },
     "Cargos": {
       "/Game/DataAsset/Cargos_Proxy": "Proxy - Oversize Cargo",
@@ -174,7 +175,8 @@
       "/Game/DataAsset/Vehicles/Vehicles_ProxyFireEngine": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
       "/Game/DataAsset/Vehicles/Vehicles_ProxyAmbulance": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
       "/Game/DataAsset/Vehicles/Vehicles_ProxyBearCat": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
-      "/Game/DataAsset/Vehicles/Vehicles_ProxyPumper": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)"
+      "/Game/DataAsset/Vehicles/Vehicles_ProxyPumper": "Proxy/SlideZone - listed by their 0.7.21 paks (a missing parent is skipped)",
+      "/Game/Majas/DataTables/Majas_Vehicles": "Maja - Vehicles"
     },
     "Decals": {
       "/Game/DataAsset/Decals_MTCTF": "Decals composite parent (gameresource.py), between Decals_Vanilla and the 32 DT_Decals slots, in Slide's-compat order. Listed by Slide's compat; not installed here, so skipped",
